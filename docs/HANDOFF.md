@@ -43,6 +43,8 @@ Overbar overlay/bar ([#9](https://github.com/abdulahmad/NHL94SNES-C-Port/pull/9)
 
 2026-11-24: `SYM_SPAonetimef` / `SYM_SPAonetimeb` (and their direction labels) renamed from `SYM_SPAonetimer*` to follow the 95PC retail HOCKEY.EXE debug string table (`onetimef` / `onetimeb` at file offsets 0x10930C / 0x109315; also bcrt2000, 12 May 2025, nhl94.com thread “New NHL95 PC tools for extracting in-game sprites, music, sounds…”), matching NHL94SNES. RAM names such as `onetimer` / `onetimerreq` are unchanged.
 
+2026-12-02: the six goalie animations follow NHL94SNES's rename to the 95PC retail HOCKEY.EXE debug string names (Abdul approved): `SYM_SPAgpoke` is `SYM_SPAgoaliepoke`, `SYM_SPAgcover` is `SYM_SPAgokneehold`, `SYM_SPAgcover2` is `SYM_SPAgoalieknee`, `SYM_SPAgsprawlr` is `SYM_SPAgofallstick`, `SYM_SPAgsprawll` is `SYM_SPAgofallglove` and `SYM_SPAgbutterfly` is `SYM_SPAgofallback` (each with its `_d0`..`_d7` labels). Same addresses; only `game/symbols_gen.h` and the two uses in `game/logic.c` change.
+
 ## Next, in order
 
 1. **Ask INDIO for ninety-four-snes's oracle tools** (snes9x hook, recordings, the routine-by-routine checker),

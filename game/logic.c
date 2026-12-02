@@ -2277,7 +2277,7 @@ l13:
         if (a >= 0x23) continue;
         if (a >= 0x14) goto l24;
         g.pf2aip[o] = 0x5A;
-        SetSPAFromA(o, (uint16_t)SYM_SPAgcover);
+        SetSPAFromA(o, (uint16_t)SYM_SPAgokneehold);
         return;
     }
     g.threat = 1;
@@ -2289,7 +2289,7 @@ l21:
 l22:
     g.facedir[o] = a;
     g.pfalock[o] = a;
-    SetSPAFromA(o, (uint16_t)SYM_SPAgpoke);
+    SetSPAFromA(o, (uint16_t)SYM_SPAgoaliepoke);
     g.goaliedivewait[o] = 0xF0;
     return;
 l23:
