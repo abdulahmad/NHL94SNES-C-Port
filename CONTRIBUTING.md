@@ -8,8 +8,8 @@ repo stands: [docs/HANDOFF.md](docs/HANDOFF.md). What "vanilla" allows: [docs/VA
 Work on a short branch off the current `main` and open one pull request into `main` per topic; it is merged with a
 normal merge commit. Every commit must pass the checks in [AGENTS.md](AGENTS.md).
 
-This repository is a derivative of [NHL94SNES](https://github.com/abdulahmad/NHL94SNES). Keep the credit near the top
-of the README and in every release, as AGENTS.md requires.
+This repository is a derivative of [NHL94SNES](https://github.com/abdulahmad/NHL94SNES). Keep the credit
+in the README and in every release, as AGENTS.md requires.
 
 ## Gates
 

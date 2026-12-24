@@ -127,6 +127,6 @@ This port is built on the community's byte-matching disassembly **NHL94SNES** by
 **chaos**, **StaticEck**, **McMarkis (Mhopkinsinc)** and **Drezz** for their help with that
 disassembly, with special thanks to **smozoma** and **kingraph**. The C is **iDNi Studios**' (INDIO), from its earlier ninety-four-snes; the controller setup, its font and the settings file are from **1nput**'s [pulseman](https://github.com/1nputs/pulseman).
 
-Anyone building on this repository (a mod, hack, port, fork or release) must carry this credit,
-near the top of their README and in the notes of every release and any text file shipped in a
+Anyone building on this repository (a mod, hack, port, fork or release) must carry this credit
+in their README and in the notes of every release and any text file shipped in a
 release archive. See AGENTS.md.
